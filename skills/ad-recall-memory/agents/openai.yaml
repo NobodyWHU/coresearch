@@ -1,0 +1,4 @@
+interface:
+  display_name: "广告召回研究共享"
+  short_description: "让 Codex 在训练前找出相关实验，结束后提炼可复用的结论与反例"
+  default_prompt: "用 $ad-recall-memory 查找与这轮生成式广告召回实验有关的历史结论，说明该保留哪些对照和哪些结论需要重验。"
